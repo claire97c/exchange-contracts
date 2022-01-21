@@ -1,4 +1,4 @@
-const WONE = "0x93edfa74e518c02c45ea258580ebce828169173aecfdb3aedad38b83a51fff5e";
+const WONE = "0xcF664087a5bB0237a0BAd6742852ec6c8d69A27a";
 exports.WRAPPED_NATIVE_TOKEN = WONE;
 exports.PNG_SYMBOL = "harPNG";
 exports.PNG_NAME = "Pangolin";
